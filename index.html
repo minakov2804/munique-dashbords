@@ -12,80 +12,23 @@
   *{margin:0;padding:0;box-sizing:border-box}
   body{font-family:'Manrope',sans-serif;background:var(--bg);color:var(--text-primary);line-height:1.5;-webkit-font-smoothing:antialiased}
   .dashboard{max-width:1380px;margin:0 auto;padding:32px 24px}
-  .header{margin-bottom:32px}
-  .header h1{font-size:28px;font-weight:800;color:var(--accent);letter-spacing:-.5px}
-  .header .subtitle{font-size:13px;color:var(--text-muted);margin-top:4px}
-  .loading-overlay{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(250,250,250,.95);z-index:1000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;transition:opacity .3s}
-  .loading-overlay.hidden{opacity:0;pointer-events:none}
-  .spinner{width:40px;height:40px;border:3px solid var(--border);border-top-color:var(--accent);border-radius:50%;animation:spin .8s linear infinite}
-  @keyframes spin{to{transform:rotate(360deg)}}
-  .loading-text{font-size:14px;color:var(--text-secondary);font-weight:600}
+  .header{margin-bottom:32px}.header h1{font-size:28px;font-weight:800;color:var(--accent);letter-spacing:-.5px}.header .subtitle{font-size:13px;color:var(--text-muted);margin-top:4px}
+  .loading-overlay{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(250,250,250,.95);z-index:1000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;transition:opacity .3s}.loading-overlay.hidden{opacity:0;pointer-events:none}.spinner{width:40px;height:40px;border:3px solid var(--border);border-top-color:var(--accent);border-radius:50%;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.loading-text{font-size:14px;color:var(--text-secondary);font-weight:600}
   .error-msg{background:var(--ibcs-red);color:#fff;padding:12px 20px;border-radius:var(--radius-sm);font-size:13px;font-weight:600;margin-bottom:20px;display:none}
-  .controls{display:flex;gap:24px;margin-bottom:28px;flex-wrap:wrap;align-items:flex-end}
-  .control-group{display:flex;flex-direction:column;gap:6px}
-  .control-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--text-muted)}
-  .toggle-group{display:flex;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);overflow:hidden}
-  .toggle-btn{padding:8px 18px;font-size:13px;font-weight:600;font-family:inherit;border:none;background:transparent;color:var(--text-secondary);cursor:pointer;transition:all .2s;border-right:1px solid var(--border)}
-  .toggle-btn:last-child{border-right:none}
-  .toggle-btn.active{background:var(--accent);color:#fff}
-  .toggle-btn:hover:not(.active){background:var(--accent-light)}
-  select{padding:8px 12px;font-size:13px;font-family:inherit;font-weight:500;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface);color:var(--text-primary);cursor:pointer;outline:none}
-  select:focus{border-color:var(--accent)}
-  .preset-btns{display:flex;gap:6px}
-  .preset-btn{padding:8px 14px;font-size:12px;font-weight:600;font-family:inherit;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface);color:var(--text-secondary);cursor:pointer;transition:all .2s;white-space:nowrap}
-  .preset-btn:hover{border-color:var(--accent);color:var(--accent)}
-  .preset-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
-  .refresh-btn{padding:8px 16px;font-size:12px;font-weight:600;font-family:inherit;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface);color:var(--text-secondary);cursor:pointer;transition:all .2s}
-  .refresh-btn:hover{border-color:var(--accent);color:var(--accent)}
-  .kpi-row{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-bottom:28px}
-  .kpi-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);transition:box-shadow .2s}
-  .kpi-card:hover{box-shadow:var(--shadow-md)}
-  .kpi-card .kpi-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--text-muted);margin-bottom:8px}
-  .kpi-card .kpi-value{font-size:26px;font-weight:800;color:var(--ibcs-fact);letter-spacing:-.5px;line-height:1.2}
-  .kpi-card .kpi-plan{font-size:12px;color:var(--ibcs-plan);margin-top:4px;font-weight:500}
-  .kpi-card .kpi-delta{font-size:13px;font-weight:700;margin-top:8px}
-  .kpi-card .kpi-vs-prev{font-size:11px;color:var(--text-muted);margin-top:2px;font-weight:500}
+  .controls{display:flex;gap:24px;margin-bottom:28px;flex-wrap:wrap;align-items:flex-end}.control-group{display:flex;flex-direction:column;gap:6px}.control-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--text-muted)}
+  .toggle-group{display:flex;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);overflow:hidden}.toggle-btn{padding:8px 18px;font-size:13px;font-weight:600;font-family:inherit;border:none;background:transparent;color:var(--text-secondary);cursor:pointer;transition:all .2s;border-right:1px solid var(--border)}.toggle-btn:last-child{border-right:none}.toggle-btn.active{background:var(--accent);color:#fff}.toggle-btn:hover:not(.active){background:var(--accent-light)}
+  select{padding:8px 12px;font-size:13px;font-family:inherit;font-weight:500;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface);color:var(--text-primary);cursor:pointer;outline:none}select:focus{border-color:var(--accent)}
+  .preset-btns{display:flex;gap:6px}.preset-btn{padding:8px 14px;font-size:12px;font-weight:600;font-family:inherit;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface);color:var(--text-secondary);cursor:pointer;transition:all .2s;white-space:nowrap}.preset-btn:hover{border-color:var(--accent);color:var(--accent)}.preset-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .refresh-btn{padding:8px 16px;font-size:12px;font-weight:600;font-family:inherit;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface);color:var(--text-secondary);cursor:pointer;transition:all .2s}.refresh-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .kpi-row{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-bottom:28px}.kpi-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);transition:box-shadow .2s}.kpi-card:hover{box-shadow:var(--shadow-md)}.kpi-card .kpi-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--text-muted);margin-bottom:8px}.kpi-card .kpi-value{font-size:26px;font-weight:800;color:var(--ibcs-fact);letter-spacing:-.5px;line-height:1.2}.kpi-card .kpi-plan{font-size:12px;color:var(--ibcs-plan);margin-top:4px;font-weight:500}.kpi-card .kpi-delta{font-size:13px;font-weight:700;margin-top:8px}.kpi-card .kpi-vs-prev{font-size:11px;color:var(--text-muted);margin-top:2px;font-weight:500}
   .delta-positive{color:var(--ibcs-green)}.delta-negative{color:var(--ibcs-red)}.delta-neutral{color:var(--text-muted)}
-  .cumul-row{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-bottom:28px}
-  .cumul-card{background:var(--accent-light);border:1px solid #BFDBFE;border-radius:var(--radius);padding:16px 20px;box-shadow:var(--shadow)}
-  .cumul-card .cl{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--accent);margin-bottom:6px;opacity:.7}
-  .cumul-card .ct{font-size:10px;font-weight:600;color:var(--accent);margin-bottom:4px;opacity:.5}
-  .cumul-card .cv{font-size:22px;font-weight:800;color:var(--accent);letter-spacing:-.5px;line-height:1.2}
-  .cumul-card .cp{font-size:11px;color:var(--text-secondary);margin-top:3px;font-weight:500}
-  .cumul-card .cd{font-size:12px;font-weight:700;margin-top:6px}
-  .section-title{font-size:18px;font-weight:700;color:var(--accent);margin-bottom:6px;letter-spacing:-.3px}
-  .section-subtitle{font-size:12px;color:var(--text-muted);margin-bottom:16px}
-  .section{margin-bottom:36px}
-  .charts-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
-  .chart-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
-  .chart-card h3{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--text-secondary);margin-bottom:16px}
-  .chart-wrapper{position:relative;height:220px}.chart-wrapper-sm{position:relative;height:180px}
-  .table-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;margin-bottom:28px}
-  table{width:100%;border-collapse:collapse;font-size:13px}
-  thead th{padding:12px 16px;text-align:left;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#fff;background:var(--accent)}
-  thead th:not(:first-child){text-align:right}
-  tbody td{padding:12px 16px;border-bottom:1px solid var(--border);font-weight:500}
-  tbody td:not(:first-child){text-align:right}
-  tbody tr:last-child td{border-bottom:none}
-  tbody tr:hover{background:#F9FAFB}
-  .status-good{color:var(--ibcs-green);font-weight:700}.status-bad{color:var(--ibcs-red);font-weight:700}
-  td.mn{font-weight:700}
-  .dyn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:16px}
-  .dyn-grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:66.66%}
-  .dyn-wrap{height:200px;position:relative}
-  .hm-wrap{overflow-x:auto}
-  .hm-table{font-size:12px;min-width:100%}
-  .hm-table thead th{padding:10px 12px;font-size:10px;white-space:nowrap;text-align:center;min-width:130px}
-  .hm-table thead th:first-child{text-align:left;min-width:160px;position:sticky;left:0;z-index:2;background:var(--accent)}
-  .hm-table tbody td{padding:8px 10px;text-align:center;vertical-align:top;min-width:130px;border-bottom:1px solid var(--border)}
-  .hm-table tbody td:first-child{text-align:left;font-weight:700;position:sticky;left:0;z-index:1;background:var(--surface);border-right:2px solid var(--border)}
-  .hc{display:flex;flex-direction:column;gap:2px;align-items:center}
-  .hf{font-size:14px;font-weight:800;color:var(--ibcs-fact)}
-  .hp{font-size:11px;color:var(--ibcs-plan);font-weight:500}
-  .hd{font-size:11px;font-weight:700}.hpc{font-size:10px;font-weight:600}
-  .legend{display:flex;gap:24px;padding:16px 0;font-size:12px;color:var(--text-muted);border-top:1px solid var(--border);margin-top:20px;flex-wrap:wrap}
-  .legend-item{display:flex;align-items:center;gap:6px;font-weight:500}
-  .legend-swatch{width:14px;height:14px;border-radius:3px}
+  .cumul-row{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-bottom:28px}.cumul-card{background:var(--accent-light);border:1px solid #BFDBFE;border-radius:var(--radius);padding:16px 20px;box-shadow:var(--shadow)}.cumul-card .cl{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--accent);margin-bottom:6px;opacity:.7}.cumul-card .ct{font-size:10px;font-weight:600;color:var(--accent);margin-bottom:4px;opacity:.5}.cumul-card .cv{font-size:22px;font-weight:800;color:var(--accent);letter-spacing:-.5px;line-height:1.2}.cumul-card .cp{font-size:11px;color:var(--text-secondary);margin-top:3px;font-weight:500}.cumul-card .cd{font-size:12px;font-weight:700;margin-top:6px}
+  .section-title{font-size:18px;font-weight:700;color:var(--accent);margin-bottom:6px;letter-spacing:-.3px}.section-subtitle{font-size:12px;color:var(--text-muted);margin-bottom:16px}.section{margin-bottom:36px}
+  .charts-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}.chart-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}.chart-card h3{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--text-secondary);margin-bottom:16px}.chart-wrapper{position:relative;height:220px}.chart-wrapper-sm{position:relative;height:180px}
+  .table-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;margin-bottom:28px}table{width:100%;border-collapse:collapse;font-size:13px}thead th{padding:12px 16px;text-align:left;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#fff;background:var(--accent)}thead th:not(:first-child){text-align:right}tbody td{padding:12px 16px;border-bottom:1px solid var(--border);font-weight:500}tbody td:not(:first-child){text-align:right}tbody tr:last-child td{border-bottom:none}tbody tr:hover{background:#F9FAFB}.status-good{color:var(--ibcs-green);font-weight:700}.status-bad{color:var(--ibcs-red);font-weight:700}td.mn{font-weight:700}
+  .dyn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:16px}.dyn-grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:66.66%}.dyn-wrap{height:200px;position:relative}
+  .hm-wrap{overflow-x:auto}.hm-table{font-size:12px;min-width:100%}.hm-table thead th{padding:10px 12px;font-size:10px;white-space:nowrap;text-align:center;min-width:130px}.hm-table thead th:first-child{text-align:left;min-width:160px;position:sticky;left:0;z-index:2;background:var(--accent)}.hm-table tbody td{padding:8px 10px;text-align:center;vertical-align:top;min-width:130px;border-bottom:1px solid var(--border)}.hm-table tbody td:first-child{text-align:left;font-weight:700;position:sticky;left:0;z-index:1;background:var(--surface);border-right:2px solid var(--border)}.hc{display:flex;flex-direction:column;gap:2px;align-items:center}.hf{font-size:14px;font-weight:800;color:var(--ibcs-fact)}.hp{font-size:11px;color:var(--ibcs-plan);font-weight:500}.hd{font-size:11px;font-weight:700}.hpc{font-size:10px;font-weight:600}
+  .legend{display:flex;gap:24px;padding:16px 0;font-size:12px;color:var(--text-muted);border-top:1px solid var(--border);margin-top:20px;flex-wrap:wrap}.legend-item{display:flex;align-items:center;gap:6px;font-weight:500}.legend-swatch{width:14px;height:14px;border-radius:3px}
   @media(max-width:1100px){.kpi-row,.cumul-row{grid-template-columns:repeat(3,1fr)}.dyn-grid{grid-template-columns:repeat(2,1fr)}.dyn-grid-2{max-width:100%}}
   @media(max-width:768px){.kpi-row,.cumul-row{grid-template-columns:repeat(2,1fr)}.charts-grid{grid-template-columns:1fr}.dyn-grid{grid-template-columns:1fr}.controls{flex-direction:column}}
 </style>
@@ -104,173 +47,117 @@
   </div>
   <div class="section"><div class="section-title" id="kT"></div><div class="kpi-row" id="kC"></div></div>
   <div class="section"><div class="section-title" id="cuT"></div><div class="section-subtitle" id="cuS"></div><div class="cumul-row" id="cuC"></div></div>
-  <div class="section">
-    <div class="section-title" id="bT">План vs Факт</div><div class="section-subtitle">IBCS: тёмные — факт, светлые — план</div>
-    <div class="charts-grid"><div class="chart-card"><h3>Денежные показатели, ₽</h3><div class="chart-wrapper"><canvas id="cR"></canvas></div></div><div class="chart-card"><h3>Отклонения факт – план, ₽</h3><div class="chart-wrapper"><canvas id="cD"></canvas></div></div></div>
-    <div class="charts-grid"><div class="chart-card"><h3>Маржинальность, %</h3><div class="chart-wrapper-sm"><canvas id="cMR"></canvas></div></div><div class="chart-card"><h3>ДРР, %</h3><div class="chart-wrapper-sm"><canvas id="cDR"></canvas></div></div></div>
-  </div>
-  <div class="section">
-    <div class="section-title" id="tT">Таблица показателей</div><div class="section-subtitle">Зелёный — позитивное, красный — негативное</div>
-    <div class="table-card"><table id="wT"><thead><tr><th>Показатель</th><th>План</th><th>Факт</th><th>Δ</th><th>% выполнения</th><th>Статус</th></tr></thead><tbody></tbody></table></div>
-  </div>
-  <div class="section">
-    <div class="section-title" id="dyT"></div><div class="section-subtitle" id="dyS"></div>
-    <div class="dyn-grid"><div class="chart-card"><h3>Заказы, ₽</h3><div class="dyn-wrap"><canvas id="dO"></canvas></div></div><div class="chart-card"><h3>Продажи, ₽</h3><div class="dyn-wrap"><canvas id="dS"></canvas></div></div><div class="chart-card"><h3>Марж.доход, ₽</h3><div class="dyn-wrap"><canvas id="dM"></canvas></div></div></div>
-    <div class="dyn-grid-2"><div class="chart-card"><h3>Маржинальность, %</h3><div class="dyn-wrap"><canvas id="dMR"></canvas></div></div><div class="chart-card"><h3>ДРР, %</h3><div class="dyn-wrap"><canvas id="dDR"></canvas></div></div></div>
-  </div>
-  <div class="section">
-    <div class="section-title" id="hmT"></div><div class="section-subtitle" id="hmS"></div>
-    <div class="table-card hm-wrap"><table class="hm-table" id="hmTb"><thead><tr id="hmH"></tr></thead><tbody id="hmB"></tbody></table></div>
-  </div>
-  <div class="legend">
-    <div class="legend-item"><div class="legend-swatch" style="background:var(--ibcs-fact)"></div>Факт</div>
-    <div class="legend-item"><div class="legend-swatch" style="background:var(--ibcs-plan)"></div>План</div>
-    <div class="legend-item"><div class="legend-swatch" style="background:var(--ibcs-green)"></div>Позитивное отклонение</div>
-    <div class="legend-item"><div class="legend-swatch" style="background:var(--ibcs-red)"></div>Негативное отклонение</div>
-  </div>
+  <div class="section"><div class="section-title" id="bT">План vs Факт</div><div class="section-subtitle">IBCS: тёмные — факт, светлые — план</div><div class="charts-grid"><div class="chart-card"><h3>Денежные показатели, ₽</h3><div class="chart-wrapper"><canvas id="cR"></canvas></div></div><div class="chart-card"><h3>Отклонения факт – план, ₽</h3><div class="chart-wrapper"><canvas id="cD"></canvas></div></div></div><div class="charts-grid"><div class="chart-card"><h3>Маржинальность, %</h3><div class="chart-wrapper-sm"><canvas id="cMR"></canvas></div></div><div class="chart-card"><h3>ДРР, %</h3><div class="chart-wrapper-sm"><canvas id="cDR"></canvas></div></div></div></div>
+  <div class="section"><div class="section-title" id="tT">Таблица показателей</div><div class="section-subtitle">Зелёный — позитивное, красный — негативное</div><div class="table-card"><table id="wT"><thead><tr><th>Показатель</th><th>План</th><th>Факт</th><th>Δ</th><th>% выполнения</th><th>Статус</th></tr></thead><tbody></tbody></table></div></div>
+  <div class="section"><div class="section-title" id="dyT"></div><div class="section-subtitle" id="dyS"></div><div class="dyn-grid"><div class="chart-card"><h3>Заказы, ₽</h3><div class="dyn-wrap"><canvas id="dO"></canvas></div></div><div class="chart-card"><h3>Продажи, ₽</h3><div class="dyn-wrap"><canvas id="dS"></canvas></div></div><div class="chart-card"><h3>Марж.доход, ₽</h3><div class="dyn-wrap"><canvas id="dM"></canvas></div></div></div><div class="dyn-grid-2"><div class="chart-card"><h3>Маржинальность, %</h3><div class="dyn-wrap"><canvas id="dMR"></canvas></div></div><div class="chart-card"><h3>ДРР, %</h3><div class="dyn-wrap"><canvas id="dDR"></canvas></div></div></div></div>
+  <div class="section"><div class="section-title" id="hmT"></div><div class="section-subtitle" id="hmS"></div><div class="table-card hm-wrap"><table class="hm-table" id="hmTb"><thead><tr id="hmH"></tr></thead><tbody id="hmB"></tbody></table></div></div>
+  <div class="legend"><div class="legend-item"><div class="legend-swatch" style="background:var(--ibcs-fact)"></div>Факт</div><div class="legend-item"><div class="legend-swatch" style="background:var(--ibcs-plan)"></div>План</div><div class="legend-item"><div class="legend-swatch" style="background:var(--ibcs-green)"></div>Позитивное отклонение</div><div class="legend-item"><div class="legend-swatch" style="background:var(--ibcs-red)"></div>Негативное отклонение</div></div>
 </div>
-
 <script>
-// ============================================================
-// CSV URLs from published Google Sheets
-// ============================================================
-const CSV_URLS = {
-  ref:   'https://docs.google.com/spreadsheets/d/e/2PACX-1vRIz_tbE0QdSir4mdAjRK9nYtdFi7d0fxTitTC8mdTQm4Oqv4pkRsB0L1h18ZvvOne0ICH9pmqjEMEB/pub?gid=42308371&single=true&output=csv',
-  WB:    'https://docs.google.com/spreadsheets/d/e/2PACX-1vRIz_tbE0QdSir4mdAjRK9nYtdFi7d0fxTitTC8mdTQm4Oqv4pkRsB0L1h18ZvvOne0ICH9pmqjEMEB/pub?gid=1372115965&single=true&output=csv',
-  Ozon:  'https://docs.google.com/spreadsheets/d/e/2PACX-1vRIz_tbE0QdSir4mdAjRK9nYtdFi7d0fxTitTC8mdTQm4Oqv4pkRsB0L1h18ZvvOne0ICH9pmqjEMEB/pub?gid=493565363&single=true&output=csv',
-  total: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRIz_tbE0QdSir4mdAjRK9nYtdFi7d0fxTitTC8mdTQm4Oqv4pkRsB0L1h18ZvvOne0ICH9pmqjEMEB/pub?gid=1966686880&single=true&output=csv',
+const CSV_URLS={
+  ref:'https://docs.google.com/spreadsheets/d/e/2PACX-1vRIz_tbE0QdSir4mdAjRK9nYtdFi7d0fxTitTC8mdTQm4Oqv4pkRsB0L1h18ZvvOne0ICH9pmqjEMEB/pub?gid=42308371&single=true&output=csv',
+  WB:'https://docs.google.com/spreadsheets/d/e/2PACX-1vRIz_tbE0QdSir4mdAjRK9nYtdFi7d0fxTitTC8mdTQm4Oqv4pkRsB0L1h18ZvvOne0ICH9pmqjEMEB/pub?gid=1372115965&single=true&output=csv',
+  Ozon:'https://docs.google.com/spreadsheets/d/e/2PACX-1vRIz_tbE0QdSir4mdAjRK9nYtdFi7d0fxTitTC8mdTQm4Oqv4pkRsB0L1h18ZvvOne0ICH9pmqjEMEB/pub?gid=493565363&single=true&output=csv',
+  total:'https://docs.google.com/spreadsheets/d/e/2PACX-1vRIz_tbE0QdSir4mdAjRK9nYtdFi7d0fxTitTC8mdTQm4Oqv4pkRsB0L1h18ZvvOne0ICH9pmqjEMEB/pub?gid=1966686880&single=true&output=csv',
 };
 
-// ============================================================
-// METRICS
-// ============================================================
-const METRIC_MAP = {
-  'Заказы, руб.':             {key:'orders',  sn:'Заказы',     t:'a',inv:false},
-  'Продажи, руб.':            {key:'sales',   sn:'Продажи',    t:'a',inv:false},
-  'Маржинальный доход, руб.': {key:'margInc', sn:'Марж.доход', t:'a',inv:false},
-  'Маржинальность, %':        {key:'margRate',sn:'Маржинальн.',t:'p',inv:false},
-  'ДРР, %':                   {key:'drr',     sn:'ДРР',        t:'p',inv:true},
+const METRIC_MAP={
+  'Заказы, руб.':{key:'orders',t:'a'},
+  'Продажи, руб.':{key:'sales',t:'a'},
+  'Маржинальный доход, руб.':{key:'margInc',t:'a'},
+  'Маржинальность, %':{key:'margRate',t:'p'},
+  'ДРР, %':{key:'drr',t:'p'},
 };
 const M=[
-  {key:'orders',  name:'Заказы, ₽',        sn:'Заказы',     t:'a',inv:false},
-  {key:'sales',   name:'Продажи, ₽',       sn:'Продажи',    t:'a',inv:false},
-  {key:'margInc', name:'Марж.доход, ₽',    sn:'Марж.доход', t:'a',inv:false},
-  {key:'margRate',name:'Маржинальность, %', sn:'Маржинальн.',t:'p',inv:false},
-  {key:'drr',     name:'ДРР, %',           sn:'ДРР',        t:'p',inv:true},
+  {key:'orders',name:'Заказы, ₽',sn:'Заказы',t:'a',inv:false},
+  {key:'sales',name:'Продажи, ₽',sn:'Продажи',t:'a',inv:false},
+  {key:'margInc',name:'Марж.доход, ₽',sn:'Марж.доход',t:'a',inv:false},
+  {key:'margRate',name:'Маржинальность, %',sn:'Маржинальн.',t:'p',inv:false},
+  {key:'drr',name:'ДРР, %',sn:'ДРР',t:'p',inv:true},
 ];
 
-// ============================================================
-// STATE & DATA
-// ============================================================
-let WD={WB:[],Ozon:[],total:[]};
-let WEEKS=[];
-let S={ch:'WB',cw:1,dp:6};
+let WD={WB:[],Ozon:[],total:[]},WEEKS=[],S={ch:'WB',cw:1,dp:6};
 
-// ============================================================
-// FETCH & PARSE CSV
-// ============================================================
-function fetchCSV(url){
-  return new Promise((resolve,reject)=>{
-    Papa.parse(url,{download:true,header:false,skipEmptyLines:true,
-      complete:r=>resolve(r.data),
-      error:e=>reject(e)});
-  });
+function fetchCSV(url){return new Promise((res,rej)=>{Papa.parse(url,{download:true,header:false,skipEmptyLines:true,complete:r=>res(r.data),error:e=>rej(e)});});}
+
+// Parse a CSV cell value into a number
+// Handles: "4 200 000" (space thousands), "3,41%" (percent with comma), "37,50%" etc.
+// Also handles п.п. suffixes and plain decimals with comma
+function parseValue(raw, metricType) {
+  if (raw == null || raw === '') return null;
+  var s = String(raw).trim();
+  if (s === '' || s === '—' || s === '-') return null;
+  
+  // Check if it ends with %
+  var isPercent = s.endsWith('%');
+  if (isPercent) s = s.slice(0, -1).trim();
+  
+  // Check if it ends with п.п.
+  var isPP = s.includes('п.п.');
+  if (isPP) s = s.replace(/п\.п\./g, '').trim();
+  
+  // Remove all spaces (thousand separators)
+  s = s.replace(/\s/g, '');
+  
+  // Replace comma with dot for decimal
+  s = s.replace(',', '.');
+  
+  // Remove + sign
+  s = s.replace(/^\+/, '');
+  
+  var n = parseFloat(s);
+  if (isNaN(n)) return null;
+  
+  // If the original had %, convert: 3.41% → 0.0341, 37.50% → 0.3750
+  if (isPercent) n = n / 100;
+  
+  return n;
 }
 
 async function loadData(){
   document.getElementById('loader').classList.remove('hidden');
   document.getElementById('errMsg').style.display='none';
   try{
-    const[refRows,wbRows,ozRows,totRows]=await Promise.all([
-      fetchCSV(CSV_URLS.ref),fetchCSV(CSV_URLS.WB),fetchCSV(CSV_URLS.Ozon),fetchCSV(CSV_URLS.total)
-    ]);
+    const[refRows,wbRows,ozRows,totRows]=await Promise.all([fetchCSV(CSV_URLS.ref),fetchCSV(CSV_URLS.WB),fetchCSV(CSV_URLS.Ozon),fetchCSV(CSV_URLS.total)]);
     parseRef(refRows);
     parseWaterfall('WB',wbRows);
     parseWaterfall('Ozon',ozRows);
     parseWaterfall('total',totRows);
-    // Find latest week with data
-    let latest=1;
-    const d=WD[S.ch];
-    for(let i=d.length-1;i>=0;i--){
-      const w=d[i];
-      if(w.orders.fact!=null||w.orders.plan!=null||w.sales.fact!=null){latest=w.week;break;}
-    }
-    S.cw=latest;
-    initControls();
-    render();
-  }catch(e){
-    document.getElementById('errMsg').textContent='Ошибка загрузки: '+e;
-    document.getElementById('errMsg').style.display='block';
-  }
+    let latest=1;const d=WD[S.ch];
+    for(let i=d.length-1;i>=0;i--){const w=d[i];if(w.orders.fact!=null||w.orders.plan!=null||w.sales.fact!=null){latest=w.week;break;}}
+    S.cw=latest;initControls();render();
+  }catch(e){document.getElementById('errMsg').textContent='Ошибка загрузки: '+e;document.getElementById('errMsg').style.display='block';}
   document.getElementById('loader').classList.add('hidden');
 }
 
 function parseRef(rows){
   WEEKS=[];
-  // Skip header row (row 0)
   for(let i=1;i<rows.length;i++){
-    const r=rows[i];
-    if(!r||!r[0])continue;
-    const num=parseInt(r[0]);
-    if(isNaN(num))continue;
+    const r=rows[i];if(!r||!r[0])continue;
+    const num=parseInt(r[0]);if(isNaN(num))continue;
     const label=r[1]||'';
-    // Extract dates from label like "Неделя 1 (29.12.2025 - 04.01.2026)"
     let df='',dt='';
     const m=label.match(/\((\d{2}\.\d{2}\.\d{4})\s*-\s*(\d{2}\.\d{2}\.\d{4})\)/);
-    if(m){
-      df=m[1].substring(0,5); // dd.MM
-      dt=m[2].substring(0,5);
-    }
+    if(m){df=m[1].substring(0,5);dt=m[2].substring(0,5);}
     WEEKS.push({num,label,dateFrom:df,dateTo:dt});
   }
 }
 
 function parseWaterfall(chKey,rows){
-  // Build week objects
   const weekMap={};
-  WEEKS.forEach(w=>{
-    weekMap[w.label]={
-      week:w.num,weekLabel:'Н'+w.num,
-      weekDates:w.dateFrom+'–'+w.dateTo,
-      weekFull:'Неделя '+w.num+' ('+w.dateFrom+'–'+w.dateTo+')',
-      orders:{fact:null,plan:null},sales:{fact:null,plan:null},
-      drr:{fact:null,plan:null},margInc:{fact:null,plan:null},
-      margRate:{fact:null,plan:null},
-    };
-  });
-  // Parse rows: col0=weekLabel, col1=metric, col2=type, col3=channel, col4=value
+  WEEKS.forEach(w=>{weekMap[w.label]={week:w.num,weekLabel:'Н'+w.num,weekDates:w.dateFrom+'–'+w.dateTo,weekFull:'Неделя '+w.num+' ('+w.dateFrom+'–'+w.dateTo+')',orders:{fact:null,plan:null},sales:{fact:null,plan:null},drr:{fact:null,plan:null},margInc:{fact:null,plan:null},margRate:{fact:null,plan:null}};});
   for(let i=1;i<rows.length;i++){
-    const r=rows[i];
-    if(!r||!r[0])continue;
-    const wl=r[0],metric=r[1],type=r[2],val=r[4];
+    const r=rows[i];if(!r||!r[0])continue;
+    const wl=r[0],metric=r[1],type=r[2],rawVal=r[4];
     if(type!=='план'&&type!=='факт')continue;
-    const mc=METRIC_MAP[metric];
-    if(!mc)continue;
-    const wObj=weekMap[wl];
-    if(!wObj)continue;
-    // Parse value: handle Russian decimal (comma), percentages
-    let numVal=null;
-    if(val!=null&&val!==''){
-      let s=String(val).replace(/\s/g,'').replace(',','.');
-      // Remove trailing % if present
-      s=s.replace(/%$/,'');
-      // Remove п.п. suffix
-      s=s.replace(/п\.п\.$/,'');
-      const n=parseFloat(s);
-      if(!isNaN(n))numVal=n;
-      // If it's a percentage stored as e.g. "3.41%" → already parsed as 3.41
-      // But in waterfall, percents are stored as decimals (0.0341)
-      // Check: if metric is percent type and value > 1, it might be display format
-      // Actually waterfall stores as decimals, so 0.0341 → keep as is
-    }
+    const mc=METRIC_MAP[metric];if(!mc)continue;
+    const wObj=weekMap[wl];if(!wObj)continue;
+    const numVal = parseValue(rawVal, mc.t);
     wObj[mc.key][type==='план'?'plan':'fact']=numVal;
   }
   WD[chKey]=WEEKS.map(w=>weekMap[w.label]).filter(Boolean);
 }
 
-// ============================================================
-// FORMAT HELPERS
-// ============================================================
 const fR=v=>v==null?'—':Math.round(v).toLocaleString('ru-RU')+' ₽';
 const fRS=v=>{if(v==null)return'—';if(Math.abs(v)>=1e6)return(v/1e6).toFixed(1).replace('.',',')+' млн';if(Math.abs(v)>=1e3)return Math.round(v/1e3).toLocaleString('ru-RU')+'k';return Math.round(v).toLocaleString('ru-RU');};
 const fP=v=>v==null?'—':(v*100).toFixed(2).replace('.',',')+' %';
@@ -283,135 +170,30 @@ const hB=(d,m)=>{if(d==null)return'transparent';const g=m.inv?d<0:d>0;const a=Ma
 const gD=()=>WD[S.ch]||[];
 const gCW=()=>{const d=gD();return d.find(w=>w.week===S.cw)||null;};
 const gV=()=>{const d=gD();const idx=d.findIndex(w=>w.week===S.cw);if(idx<0)return[];const s=Math.max(0,idx+1-S.dp);return d.slice(s,idx+1);};
-
 let CC={};const dC=id=>{if(CC[id]){CC[id].destroy();delete CC[id];}};
 
-// ============================================================
-// CONTROLS
-// ============================================================
 function initControls(){
-  const sel=document.getElementById('curW');
-  sel.innerHTML='';
-  gD().forEach(w=>{
-    const o=document.createElement('option');
-    o.value=w.week;o.textContent='Неделя '+w.week+' ('+w.weekDates+')';
-    if(w.week===S.cw)o.selected=true;sel.appendChild(o);
-  });
+  const sel=document.getElementById('curW');sel.innerHTML='';
+  gD().forEach(w=>{const o=document.createElement('option');o.value=w.week;o.textContent='Неделя '+w.week+' ('+w.weekDates+')';if(w.week===S.cw)o.selected=true;sel.appendChild(o);});
   sel.onchange=()=>{S.cw=parseInt(sel.value);render();};
-  document.querySelectorAll('#chT .toggle-btn').forEach(b=>{b.onclick=()=>{
-    document.querySelectorAll('#chT .toggle-btn').forEach(x=>x.classList.remove('active'));
-    b.classList.add('active');S.ch=b.dataset.value;render();};});
-  document.querySelectorAll('#dT .toggle-btn').forEach(b=>{b.onclick=()=>{
-    document.querySelectorAll('#dT .toggle-btn').forEach(x=>x.classList.remove('active'));
-    document.querySelectorAll('.preset-btn').forEach(x=>x.classList.remove('active'));
-    b.classList.add('active');S.dp=parseInt(b.dataset.value);render();};});
-  document.querySelectorAll('.preset-btn').forEach(b=>{b.onclick=()=>{
-    document.querySelectorAll('.preset-btn').forEach(x=>x.classList.remove('active'));
-    document.querySelectorAll('#dT .toggle-btn').forEach(x=>x.classList.remove('active'));
-    b.classList.add('active');
-    if(b.dataset.preset==='ytd')S.dp=S.cw;
-    if(b.dataset.preset==='quarter'){const qs=Math.floor((S.cw-1)/13)*13+1;S.dp=S.cw-qs+1;}
-    render();};});
+  document.querySelectorAll('#chT .toggle-btn').forEach(b=>{b.onclick=()=>{document.querySelectorAll('#chT .toggle-btn').forEach(x=>x.classList.remove('active'));b.classList.add('active');S.ch=b.dataset.value;render();};});
+  document.querySelectorAll('#dT .toggle-btn').forEach(b=>{b.onclick=()=>{document.querySelectorAll('#dT .toggle-btn').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.preset-btn').forEach(x=>x.classList.remove('active'));b.classList.add('active');S.dp=parseInt(b.dataset.value);render();};});
+  document.querySelectorAll('.preset-btn').forEach(b=>{b.onclick=()=>{document.querySelectorAll('.preset-btn').forEach(x=>x.classList.remove('active'));document.querySelectorAll('#dT .toggle-btn').forEach(x=>x.classList.remove('active'));b.classList.add('active');if(b.dataset.preset==='ytd')S.dp=S.cw;if(b.dataset.preset==='quarter'){const qs=Math.floor((S.cw-1)/13)*13+1;S.dp=S.cw-qs+1;}render();};});
 }
 
-// ============================================================
-// RENDER
-// ============================================================
-function renderKPI(){
-  const w=gCW();if(!w)return;
-  const vis=gV(),prev=vis.length>=2?vis[vis.length-2]:null;
-  document.getElementById('kT').textContent='Текущая неделя — '+w.weekFull;
-  document.getElementById('kC').innerHTML=M.map(m=>{
-    const f=w[m.key].fact,p=w[m.key].plan;
-    const d=(f!=null&&p!=null)?f-p:null;const cls=vc(d,m),ar=d>0?'▲':d<0?'▼':'';
-    let vp='';
-    if(prev&&prev[m.key].fact!=null&&f!=null&&prev[m.key].fact!==0){
-      const ch=((f-prev[m.key].fact)/Math.abs(prev[m.key].fact)*100);
-      vp='vs пред. нед.: '+(ch>0?'+':'')+ch.toFixed(1).replace('.',',')+' %';}
-    const fs=m.t==='p'?fP(f):fR(f),ps=m.t==='p'?fP(p):fR(p);
-    return`<div class="kpi-card"><div class="kpi-label">${m.sn}</div><div class="kpi-value">${f!=null?fs:'—'}</div><div class="kpi-plan">План: ${p!=null?ps:'—'}</div><div class="kpi-delta ${cls}">${ar} ${fD(d,m.t)}</div><div class="kpi-vs-prev">${vp}</div></div>`;
-  }).join('');
-}
+function renderKPI(){const w=gCW();if(!w)return;const vis=gV(),prev=vis.length>=2?vis[vis.length-2]:null;document.getElementById('kT').textContent='Текущая неделя — '+w.weekFull;document.getElementById('kC').innerHTML=M.map(m=>{const f=w[m.key].fact,p=w[m.key].plan;const d=(f!=null&&p!=null)?f-p:null;const cls=vc(d,m),ar=d>0?'▲':d<0?'▼':'';let vp='';if(prev&&prev[m.key].fact!=null&&f!=null&&prev[m.key].fact!==0){const ch=((f-prev[m.key].fact)/Math.abs(prev[m.key].fact)*100);vp='vs пред. нед.: '+(ch>0?'+':'')+ch.toFixed(1).replace('.',',')+' %';}const fs=m.t==='p'?fP(f):fR(f),ps=m.t==='p'?fP(p):fR(p);return`<div class="kpi-card"><div class="kpi-label">${m.sn}</div><div class="kpi-value">${f!=null?fs:'—'}</div><div class="kpi-plan">План: ${p!=null?ps:'—'}</div><div class="kpi-delta ${cls}">${ar} ${fD(d,m.t)}</div><div class="kpi-vs-prev">${vp}</div></div>`;}).join('');}
 
-function renderCumul(){
-  const ws=gV();if(ws.length===0)return;
-  const fi=ws[0],la=ws[ws.length-1];
-  document.getElementById('cuT').textContent='Накопительно за '+ws.length+' недель';
-  document.getElementById('cuS').textContent=fi.weekFull+' → '+la.weekFull;
-  document.getElementById('cuC').innerHTML=M.map(m=>{
-    if(m.t==='a'){
-      const fT=ws.reduce((s,w)=>s+((w[m.key].fact!=null)?w[m.key].fact:0),0);
-      const pT=ws.reduce((s,w)=>s+((w[m.key].plan!=null)?w[m.key].plan:0),0);
-      const d=fT-pT,cls=vc(d,m);
-      return`<div class="cumul-card"><div class="cl">${m.sn}</div><div class="ct">Сумма за период</div><div class="cv">${fR(fT)}</div><div class="cp">План: ${fR(pT)}</div><div class="cd ${cls}">${fD(d,m.t)} (${fF(fT,pT,m.t)})</div></div>`;
-    }else{
-      const vals=ws.filter(w=>w[m.key].fact!=null);const pvals=ws.filter(w=>w[m.key].plan!=null);
-      const fA=vals.length?vals.reduce((s,w)=>s+w[m.key].fact,0)/vals.length:null;
-      const pA=pvals.length?pvals.reduce((s,w)=>s+w[m.key].plan,0)/pvals.length:null;
-      const d=(fA!=null&&pA!=null)?fA-pA:null;const cls=vc(d,m);
-      return`<div class="cumul-card"><div class="cl">${m.sn}</div><div class="ct">Среднее за период</div><div class="cv">${fA!=null?fP(fA):'—'}</div><div class="cp">План (ср.): ${pA!=null?fP(pA):'—'}</div><div class="cd ${cls}">${d!=null?fPP(d):'—'}</div></div>`;
-    }
-  }).join('');
-}
+function renderCumul(){const ws=gV();if(ws.length===0)return;const fi=ws[0],la=ws[ws.length-1];document.getElementById('cuT').textContent='Накопительно за '+ws.length+' недель';document.getElementById('cuS').textContent=fi.weekFull+' → '+la.weekFull;document.getElementById('cuC').innerHTML=M.map(m=>{if(m.t==='a'){const fT=ws.reduce((s,w)=>s+((w[m.key].fact!=null)?w[m.key].fact:0),0);const pT=ws.reduce((s,w)=>s+((w[m.key].plan!=null)?w[m.key].plan:0),0);const d=fT-pT,cls=vc(d,m);return`<div class="cumul-card"><div class="cl">${m.sn}</div><div class="ct">Сумма за период</div><div class="cv">${fR(fT)}</div><div class="cp">План: ${fR(pT)}</div><div class="cd ${cls}">${fD(d,m.t)} (${fF(fT,pT,m.t)})</div></div>`;}else{const vals=ws.filter(w=>w[m.key].fact!=null);const pvals=ws.filter(w=>w[m.key].plan!=null);const fA=vals.length?vals.reduce((s,w)=>s+w[m.key].fact,0)/vals.length:null;const pA=pvals.length?pvals.reduce((s,w)=>s+w[m.key].plan,0)/pvals.length:null;const d=(fA!=null&&pA!=null)?fA-pA:null;const cls=vc(d,m);return`<div class="cumul-card"><div class="cl">${m.sn}</div><div class="ct">Среднее за период</div><div class="cv">${fA!=null?fP(fA):'—'}</div><div class="cp">План (ср.): ${pA!=null?fP(pA):'—'}</div><div class="cd ${cls}">${d!=null?fPP(d):'—'}</div></div>`;}}).join('');}
 
-function renderBars(){
-  const w=gCW();if(!w)return;
-  document.getElementById('bT').textContent='План vs Факт — '+w.weekFull;
-  const rM=M.filter(m=>m.t==='a');
-  dC('r');CC.r=new Chart(document.getElementById('cR'),{type:'bar',data:{labels:rM.map(m=>m.sn),datasets:[{label:'План',data:rM.map(m=>w[m.key].plan),backgroundColor:'#B0B0B0',borderRadius:4,barPercentage:.7},{label:'Факт',data:rM.map(m=>w[m.key].fact),backgroundColor:'#2D2D2D',borderRadius:4,barPercentage:.7}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{font:{family:'Manrope',size:11},usePointStyle:true,pointStyle:'rectRounded'}},tooltip:{callbacks:{label:c=>c.dataset.label+': '+fRS(c.raw)}}},scales:{y:{ticks:{callback:v=>fRS(v),font:{size:10}},grid:{color:'#F0F0F0'}},x:{ticks:{font:{size:11,weight:'600'}},grid:{display:false}}}}});
-  const deltas=rM.map(m=>((w[m.key].fact||0)-(w[m.key].plan||0)));
-  const dCo=rM.map((m,i)=>(m.inv?deltas[i]<0:deltas[i]>0)?'#16A34A':'#DC2626');
-  dC('d');CC.d=new Chart(document.getElementById('cD'),{type:'bar',data:{labels:rM.map(m=>m.sn),datasets:[{label:'Δ',data:deltas,backgroundColor:dCo,borderRadius:4,barPercentage:.5}]},options:{responsive:true,maintainAspectRatio:false,indexAxis:'y',plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>fRS(c.raw)}}},scales:{x:{ticks:{callback:v=>fRS(v),font:{size:10}},grid:{color:'#F0F0F0'}},y:{ticks:{font:{size:11,weight:'600'}},grid:{display:false}}}}});
-  const mf=w.margRate.fact,mp=w.margRate.plan;
-  dC('mr');if(mf!=null&&mp!=null){CC.mr=new Chart(document.getElementById('cMR'),{type:'bar',data:{labels:['Маржинальность'],datasets:[{label:'План',data:[mp],backgroundColor:'#B0B0B0',borderRadius:4,barPercentage:.5},{label:'Факт',data:[mf],backgroundColor:'#2D2D2D',borderRadius:4,barPercentage:.5}]},options:{responsive:true,maintainAspectRatio:false,indexAxis:'y',plugins:{legend:{position:'bottom',labels:{font:{family:'Manrope',size:11},usePointStyle:true}},tooltip:{callbacks:{label:c=>c.dataset.label+': '+fP(c.raw)}}},scales:{x:{min:0,max:Math.max(mf,mp)*1.3,ticks:{callback:v=>fP(v),font:{size:10}},grid:{color:'#F0F0F0'}},y:{ticks:{font:{size:11,weight:'600'}},grid:{display:false}}}}});}
-  const df=w.drr.fact,dp=w.drr.plan;
-  dC('dr');if(df!=null&&dp!=null){CC.dr=new Chart(document.getElementById('cDR'),{type:'bar',data:{labels:['ДРР'],datasets:[{label:'План',data:[dp],backgroundColor:'#B0B0B0',borderRadius:4,barPercentage:.5},{label:'Факт',data:[df],backgroundColor:'#2D2D2D',borderRadius:4,barPercentage:.5}]},options:{responsive:true,maintainAspectRatio:false,indexAxis:'y',plugins:{legend:{position:'bottom',labels:{font:{family:'Manrope',size:11},usePointStyle:true}},tooltip:{callbacks:{label:c=>c.dataset.label+': '+fP(c.raw)}}},scales:{x:{min:0,max:Math.max(df,dp)*1.5,ticks:{callback:v=>fP(v),font:{size:10}},grid:{color:'#F0F0F0'}},y:{ticks:{font:{size:11,weight:'600'}},grid:{display:false}}}}});}
-}
+function renderBars(){const w=gCW();if(!w)return;document.getElementById('bT').textContent='План vs Факт — '+w.weekFull;const rM=M.filter(m=>m.t==='a');dC('r');CC.r=new Chart(document.getElementById('cR'),{type:'bar',data:{labels:rM.map(m=>m.sn),datasets:[{label:'План',data:rM.map(m=>w[m.key].plan),backgroundColor:'#B0B0B0',borderRadius:4,barPercentage:.7},{label:'Факт',data:rM.map(m=>w[m.key].fact),backgroundColor:'#2D2D2D',borderRadius:4,barPercentage:.7}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{font:{family:'Manrope',size:11},usePointStyle:true,pointStyle:'rectRounded'}},tooltip:{callbacks:{label:c=>c.dataset.label+': '+fRS(c.raw)}}},scales:{y:{ticks:{callback:v=>fRS(v),font:{size:10}},grid:{color:'#F0F0F0'}},x:{ticks:{font:{size:11,weight:'600'}},grid:{display:false}}}}});const deltas=rM.map(m=>((w[m.key].fact||0)-(w[m.key].plan||0)));const dCo=rM.map((m,i)=>(m.inv?deltas[i]<0:deltas[i]>0)?'#16A34A':'#DC2626');dC('d');CC.d=new Chart(document.getElementById('cD'),{type:'bar',data:{labels:rM.map(m=>m.sn),datasets:[{label:'Δ',data:deltas,backgroundColor:dCo,borderRadius:4,barPercentage:.5}]},options:{responsive:true,maintainAspectRatio:false,indexAxis:'y',plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>fRS(c.raw)}}},scales:{x:{ticks:{callback:v=>fRS(v),font:{size:10}},grid:{color:'#F0F0F0'}},y:{ticks:{font:{size:11,weight:'600'}},grid:{display:false}}}}});const mf=w.margRate.fact,mp=w.margRate.plan;dC('mr');if(mf!=null&&mp!=null){CC.mr=new Chart(document.getElementById('cMR'),{type:'bar',data:{labels:['Маржинальность'],datasets:[{label:'План',data:[mp],backgroundColor:'#B0B0B0',borderRadius:4,barPercentage:.5},{label:'Факт',data:[mf],backgroundColor:'#2D2D2D',borderRadius:4,barPercentage:.5}]},options:{responsive:true,maintainAspectRatio:false,indexAxis:'y',plugins:{legend:{position:'bottom',labels:{font:{family:'Manrope',size:11},usePointStyle:true}},tooltip:{callbacks:{label:c=>c.dataset.label+': '+fP(c.raw)}}},scales:{x:{min:0,max:Math.max(mf,mp)*1.3,ticks:{callback:v=>fP(v),font:{size:10}},grid:{color:'#F0F0F0'}},y:{ticks:{font:{size:11,weight:'600'}},grid:{display:false}}}}});}const df=w.drr.fact,dp=w.drr.plan;dC('dr');if(df!=null&&dp!=null){CC.dr=new Chart(document.getElementById('cDR'),{type:'bar',data:{labels:['ДРР'],datasets:[{label:'План',data:[dp],backgroundColor:'#B0B0B0',borderRadius:4,barPercentage:.5},{label:'Факт',data:[df],backgroundColor:'#2D2D2D',borderRadius:4,barPercentage:.5}]},options:{responsive:true,maintainAspectRatio:false,indexAxis:'y',plugins:{legend:{position:'bottom',labels:{font:{family:'Manrope',size:11},usePointStyle:true}},tooltip:{callbacks:{label:c=>c.dataset.label+': '+fP(c.raw)}}},scales:{x:{min:0,max:Math.max(df,dp)*1.5,ticks:{callback:v=>fP(v),font:{size:10}},grid:{color:'#F0F0F0'}},y:{ticks:{font:{size:11,weight:'600'}},grid:{display:false}}}}});}}
 
-function renderTable(){
-  const w=gCW();if(!w)return;
-  document.getElementById('tT').textContent='Таблица показателей — '+w.weekFull;
-  document.querySelector('#wT tbody').innerHTML=M.map(m=>{
-    const f=w[m.key].fact,p=w[m.key].plan;const d=(f!=null&&p!=null)?f-p:null;const cls=vc(d,m);
-    const ic=d==null?'—':(m.inv?(d<=0?'✓':'!'):(d>=0?'✓':'!'));
-    const iCl=ic==='✓'?'status-good':ic==='!'?'status-bad':'';
-    const ps=m.t==='p'?fP(p):fR(p),fs=m.t==='p'?fP(f):fR(f);
-    return`<tr><td class="mn">${m.name}</td><td>${p!=null?ps:'—'}</td><td style="font-weight:700">${f!=null?fs:'—'}</td><td class="${cls}" style="font-weight:700">${fD(d,m.t)}</td><td class="${cls}" style="font-weight:600">${fF(f,p,m.t)}</td><td class="${iCl}" style="font-size:18px;text-align:center">${ic}</td></tr>`;
-  }).join('');
-}
+function renderTable(){const w=gCW();if(!w)return;document.getElementById('tT').textContent='Таблица показателей — '+w.weekFull;document.querySelector('#wT tbody').innerHTML=M.map(m=>{const f=w[m.key].fact,p=w[m.key].plan;const d=(f!=null&&p!=null)?f-p:null;const cls=vc(d,m);const ic=d==null?'—':(m.inv?(d<=0?'✓':'!'):(d>=0?'✓':'!'));const iCl=ic==='✓'?'status-good':ic==='!'?'status-bad':'';const ps=m.t==='p'?fP(p):fR(p),fs=m.t==='p'?fP(f):fR(f);return`<tr><td class="mn">${m.name}</td><td>${p!=null?ps:'—'}</td><td style="font-weight:700">${f!=null?fs:'—'}</td><td class="${cls}" style="font-weight:700">${fD(d,m.t)}</td><td class="${cls}" style="font-weight:600">${fF(f,p,m.t)}</td><td class="${iCl}" style="font-size:18px;text-align:center">${ic}</td></tr>`;}).join('');}
 
-function renderDyn(){
-  const ws=gV();if(ws.length===0)return;
-  const lb=ws.map(w=>w.weekLabel),fi=ws[0],la=ws[ws.length-1];
-  document.getElementById('dyT').textContent='Динамика за '+ws.length+' недель';
-  document.getElementById('dyS').textContent=fi.weekFull+' → '+la.weekFull;
-  [{id:'dO',key:'orders',fmt:fRS},{id:'dS',key:'sales',fmt:fRS},{id:'dM',key:'margInc',fmt:fRS},{id:'dMR',key:'margRate',fmt:fP},{id:'dDR',key:'drr',fmt:fP}].forEach(d=>{
-    const facts=ws.map(w=>w[d.key].fact),plans=ws.map(w=>w[d.key].plan);
-    dC(d.id);CC[d.id]=new Chart(document.getElementById(d.id),{type:'line',data:{labels:lb,datasets:[{label:'Факт',data:facts,borderColor:'#2D2D2D',backgroundColor:'rgba(45,45,45,0.05)',borderWidth:3,pointRadius:4,pointBackgroundColor:'#2D2D2D',fill:true,tension:.3},{label:'План',data:plans,borderColor:'#B0B0B0',borderDash:[6,4],borderWidth:1.5,pointRadius:3,pointBackgroundColor:'#B0B0B0',fill:false,tension:.3}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{font:{family:'Manrope',size:10},usePointStyle:true,pointStyle:'line',boxWidth:20}},tooltip:{callbacks:{label:c=>c.dataset.label+': '+d.fmt(c.raw)}}},scales:{y:{ticks:{callback:v=>d.fmt(v),font:{size:9},maxTicksLimit:6},grid:{color:'#F0F0F0'}},x:{ticks:{font:{size:10,weight:'600'}},grid:{display:false}}}}});
-  });
-}
+function renderDyn(){const ws=gV();if(ws.length===0)return;const lb=ws.map(w=>w.weekLabel),fi=ws[0],la=ws[ws.length-1];document.getElementById('dyT').textContent='Динамика за '+ws.length+' недель';document.getElementById('dyS').textContent=fi.weekFull+' → '+la.weekFull;[{id:'dO',key:'orders',fmt:fRS},{id:'dS',key:'sales',fmt:fRS},{id:'dM',key:'margInc',fmt:fRS},{id:'dMR',key:'margRate',fmt:fP},{id:'dDR',key:'drr',fmt:fP}].forEach(d=>{const facts=ws.map(w=>w[d.key].fact),plans=ws.map(w=>w[d.key].plan);dC(d.id);CC[d.id]=new Chart(document.getElementById(d.id),{type:'line',data:{labels:lb,datasets:[{label:'Факт',data:facts,borderColor:'#2D2D2D',backgroundColor:'rgba(45,45,45,0.05)',borderWidth:3,pointRadius:4,pointBackgroundColor:'#2D2D2D',fill:true,tension:.3},{label:'План',data:plans,borderColor:'#B0B0B0',borderDash:[6,4],borderWidth:1.5,pointRadius:3,pointBackgroundColor:'#B0B0B0',fill:false,tension:.3}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{font:{family:'Manrope',size:10},usePointStyle:true,pointStyle:'line',boxWidth:20}},tooltip:{callbacks:{label:c=>c.dataset.label+': '+d.fmt(c.raw)}}},scales:{y:{ticks:{callback:v=>d.fmt(v),font:{size:9},maxTicksLimit:6},grid:{color:'#F0F0F0'}},x:{ticks:{font:{size:10,weight:'600'}},grid:{display:false}}}}});});}
 
-function renderHM(){
-  const ws=gV();if(ws.length===0)return;
-  const fi=ws[0],la=ws[ws.length-1];
-  document.getElementById('hmT').textContent='Сравнительная таблица — '+ws.length+' недель';
-  document.getElementById('hmS').textContent=fi.weekFull+' → '+la.weekFull;
-  document.getElementById('hmH').innerHTML='<th>Показатель</th>'+ws.map(w=>`<th>${w.weekLabel}<br><span style="font-weight:400;font-size:9px;opacity:.8">${w.weekDates}</span></th>`).join('');
-  document.getElementById('hmB').innerHTML=M.map(m=>{
-    const cells=ws.map(w=>{
-      const f=w[m.key].fact,p=w[m.key].plan;
-      if(f==null&&p==null)return'<td><div class="hc"><span class="hf">—</span></div></td>';
-      const d=(f!=null&&p!=null)?f-p:null;const bg=hB(d,m),cls=vc(d,m);
-      const fs=m.t==='p'?fP(f):fRS(f),ps=m.t==='p'?fP(p):fRS(p);
-      return`<td style="background:${bg}"><div class="hc"><span class="hf">${f!=null?fs:'—'}</span><span class="hp">план: ${p!=null?ps:'—'}</span><span class="hd ${cls}">${d!=null?fD(d,m.t):'—'}</span><span class="hpc ${cls}">${(f!=null&&p!=null)?fF(f,p,m.t):'—'}</span></div></td>`;
-    }).join('');
-    return`<tr><td>${m.name}</td>${cells}</tr>`;
-  }).join('');
-}
+function renderHM(){const ws=gV();if(ws.length===0)return;const fi=ws[0],la=ws[ws.length-1];document.getElementById('hmT').textContent='Сравнительная таблица — '+ws.length+' недель';document.getElementById('hmS').textContent=fi.weekFull+' → '+la.weekFull;document.getElementById('hmH').innerHTML='<th>Показатель</th>'+ws.map(w=>`<th>${w.weekLabel}<br><span style="font-weight:400;font-size:9px;opacity:.8">${w.weekDates}</span></th>`).join('');document.getElementById('hmB').innerHTML=M.map(m=>{const cells=ws.map(w=>{const f=w[m.key].fact,p=w[m.key].plan;if(f==null&&p==null)return'<td><div class="hc"><span class="hf">—</span></div></td>';const d=(f!=null&&p!=null)?f-p:null;const bg=hB(d,m),cls=vc(d,m);const fs=m.t==='p'?fP(f):fRS(f),ps=m.t==='p'?fP(p):fRS(p);return`<td style="background:${bg}"><div class="hc"><span class="hf">${f!=null?fs:'—'}</span><span class="hp">план: ${p!=null?ps:'—'}</span><span class="hd ${cls}">${d!=null?fD(d,m.t):'—'}</span><span class="hpc ${cls}">${(f!=null&&p!=null)?fF(f,p,m.t):'—'}</span></div></td>`;}).join('');return`<tr><td>${m.name}</td>${cells}</tr>`;}).join('');}
 
 function render(){renderKPI();renderCumul();renderBars();renderTable();renderDyn();renderHM();}
-
-// START
 loadData();
 </script>
 </body>
